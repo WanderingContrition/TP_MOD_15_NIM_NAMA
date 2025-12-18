@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928861071996",
+    "project_id": "watchlistapp-db34a",
+    "storage_bucket": "watchlistapp-db34a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928861071996:android:c50da0a32facdb4ca3b7f9",
+        "android_client_info": {
+          "package_name": "com.example.watchlistapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyHAMIFUI4jjgI4DDHVUL4fIzK-V0hk5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
